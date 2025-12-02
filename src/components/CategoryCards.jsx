@@ -55,7 +55,7 @@ const CategoryCards = () => {
             <div 
               key={index} 
               className="category-card"
-              style={{ backgroundColor: category.bgColor }}
+              style={{ backgroundColor: "#EDF9F6" }}
             >
               <div className="category-content">
                 <h3>{category.title}</h3>

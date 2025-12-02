@@ -4,11 +4,6 @@ import './Header.css'
 const Header = () => {
   return (
     <header className="header">
-      <div className="header-top">
-        <div className="container">
-          <p className="shipping-notice">Free Shipping Across U.S.A. On All Orders</p>
-        </div>
-      </div>
       <nav className="navbar">
         <div className="container">
           <div className="nav-content">
