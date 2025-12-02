@@ -1,0 +1,83 @@
+.charitable-initiatives {
+  background: url('https://static.codia.ai/image/2025-11-30/gbG47HCYEs.png') center/cover;
+  padding: 120px 0;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.charitable-initiatives::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.charitable-content {
+  position: relative;
+  z-index: 1;
+}
+
+.charitable-content h2 {
+  font-weight: 700;
+  font-size: 43px;
+  line-height: 54px;
+  letter-spacing: 0.6px;
+  margin-bottom: 16px;
+}
+
+.charitable-content h3 {
+  font-weight: 700;
+  font-size: 43px;
+  line-height: 54px;
+  letter-spacing: 0.6px;
+  margin-bottom: 32px;
+}
+
+.charitable-content p {
+  font-size: 22px;
+  line-height: 32px;
+  letter-spacing: 0.6px;
+  margin-bottom: 80px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.charity-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.charity-logos img {
+  height: 60px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+@media (max-width: 768px) {
+  .charitable-content h2,
+  .charitable-content h3 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  
+  .charitable-content p {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  
+  .charity-logos {
+    gap: 30px;
+  }
+  
+  .charity-logos img {
+    height: 40px;
+  }
+}

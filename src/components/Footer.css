@@ -1,0 +1,279 @@
+.footer {
+  background: #F2F3F5;
+}
+
+.footer-main {
+  padding: 80px 0;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px;
+}
+
+.footer-section h3 {
+  font-weight: 500;
+  font-size: 29px;
+  line-height: 36px;
+  letter-spacing: 0.6px;
+  color: #000000;
+  margin-bottom: 24px;
+}
+
+.footer-section p {
+  font-weight: 300;
+  font-size: 18px;
+  letter-spacing: 0.6px;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.phone {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 38px;
+  letter-spacing: 0.6px;
+  color: #000000;
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.social-icon.facebook {
+  background: #2AABED;
+}
+
+.social-icon.twitter {
+  background: #1D9BF0;
+}
+
+.social-icon.telegram {
+  background: linear-gradient(135deg, #2AABEE 0%, #229ED9 100%);
+}
+
+.social-icon.linkedin {
+  background: #29A9EA;
+}
+
+.newsletter {
+  background: #1A69BE;
+  padding: 50px 0;
+}
+
+.newsletter-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.newsletter-text h3 {
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 40px;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.newsletter-text p {
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 0;
+}
+
+.newsletter-form input {
+  width: 440px;
+  height: 54px;
+  background: #145EAD;
+  border: 1px solid white;
+  border-right: none;
+  padding: 0 20px;
+  color: white;
+  font-size: 16px;
+}
+
+.newsletter-form input::placeholder {
+  color: #E9EDF4;
+}
+
+.newsletter-form button {
+  width: 146px;
+  height: 54px;
+  background: white;
+  color: #000000;
+  border: 1px solid white;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.footer-bottom {
+  background: #FAFAFA;
+  padding: 40px 0;
+}
+
+.footer-bottom-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+}
+
+.footer-logo {
+  width: 206px;
+  height: 63px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  font-size: 17px;
+  line-height: 26px;
+  color: #5C5C5C;
+  margin-bottom: 8px;
+}
+
+.footer-products h4 {
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 24px;
+  color: #1A69BE;
+  margin-bottom: 20px;
+  border-left: 1px solid #000000;
+  padding-left: 20px;
+}
+
+.product-columns {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+}
+
+.product-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.product-column li {
+  font-size: 17px;
+  line-height: 24px;
+  color: #5C5C5C;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.product-column li:hover {
+  color: #1A69BE;
+}
+
+.footer-legal {
+  background: #E7E6E6;
+  padding: 25px 0;
+}
+
+.legal-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.disclaimer {
+  text-align: center;
+  flex: 1;
+}
+
+.disclaimer p {
+  font-size: 16px;
+  line-height: 24px;
+  color: #5C5C5C;
+  margin-bottom: 4px;
+}
+
+.copyright p {
+  font-size: 16px;
+  line-height: 20px;
+  color: #434343;
+}
+
+.legal-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legal-links a {
+  font-size: 16px;
+  line-height: 20px;
+  color: #434343;
+  text-decoration: none;
+}
+
+.legal-links a:hover {
+  color: #1A69BE;
+}
+
+.legal-links span {
+  color: #434343;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .newsletter-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .newsletter-form {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .newsletter-form input {
+    width: 100%;
+    border-right: 1px solid white;
+    border-bottom: none;
+  }
+  
+  .newsletter-form button {
+    width: 100%;
+  }
+  
+  .footer-bottom-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .product-columns {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .legal-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}

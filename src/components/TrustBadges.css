@@ -1,0 +1,73 @@
+.trust-badges {
+  background: url('https://static.codia.ai/image/2025-11-30/DkF6PeqCaY.png') center/cover;
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+}
+
+.trust-badges::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.trust-content {
+  position: relative;
+  z-index: 1;
+}
+
+.trust-content h2 {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 43px;
+  letter-spacing: 0.6px;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+.trust-content p {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.6px;
+  color: #000000;
+  margin-bottom: 60px;
+}
+
+.badges-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 76px;
+  flex-wrap: wrap;
+}
+
+.badges-grid img {
+  width: 84px;
+  height: 62px;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .trust-content h2 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+  
+  .trust-content p {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  
+  .badges-grid {
+    gap: 40px;
+  }
+  
+  .badges-grid img {
+    width: 60px;
+    height: 45px;
+  }
+}
